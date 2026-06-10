@@ -6,7 +6,7 @@ export default function Navbar() {
     <header className="site-header">
       <nav className="navbar" aria-label="Navigation principale">
         <NavLink className="navbar__brand" to="/" aria-label="Accueil">
-          <img src="/logo.png" alt="Logo banque" />
+          <img src="/logo.png" alt="Jet Salaf Logo" />
         </NavLink>
 
         <div className="navbar__links">
@@ -22,6 +22,16 @@ export default function Navbar() {
               {profile.navLabel}
             </NavLink>
           ))}
+          
+          {/* Nouveau lien Contactez-nous inséré de manière propre */}
+          <NavLink 
+            to="/contact" 
+            className={({ isActive }) => 
+              `navbar__link ${isActive ? "is-active" : ""}`.trim()
+            }
+          >
+            Contactez-nous
+          </NavLink>
         </div>
 
         <a className="navbar__cta" href="#espace-client">

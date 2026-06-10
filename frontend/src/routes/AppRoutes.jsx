@@ -18,6 +18,9 @@ const ProfessionLiberaleRequest = lazy(() =>
   import("../pages/Requests/ProfessionLiberaleRequest")
 );
 
+// 1. Importation asynchrone de ta nouvelle page de contact
+const ContacterNous = lazy(() => import("../pages/Contact/ContacterNous.jsx"));
+
 export default function AppRoutes() {
   return (
     <Suspense fallback={<PageLoader />}>
@@ -35,6 +38,11 @@ export default function AppRoutes() {
             path="demande-profession-liberale"
             element={<ProfessionLiberaleRequest />}
           />
+          
+          {/* 2. Déclaration de la route pour le formulaire de contact */}
+          <Route path="contact" element={<ContacterNous />} />
+
+          {/* Redirection automatique si l'URL ne correspond à rien (laisser en dernier) */}
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>

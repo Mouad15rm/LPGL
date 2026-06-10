@@ -4,7 +4,29 @@
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 }
+/* Couleur de ton bouton "Espace client" */
+:root {
+  --cyan-primary: #00C2E0; 
+  --navy-dark: #0f172a; /* Bleu très sombre pour l'ADN et le Footer */
+  --white: #ffffff;
+}
 
+.btn--cyan {
+  background-color: var(--cyan-primary);
+  color: white;
+  border-radius: 50px;
+}
+
+.section-adn, .main-footer {
+  background-color: var(--navy-dark);
+  color: var(--white);
+}
+
+.section-final-cta {
+  background: linear-gradient(135deg, #091e3a 0%, #00172d 100%);
+  color: white;
+  padding: 80px 20px;
+}
 * {
   box-sizing: border-box;
 }
